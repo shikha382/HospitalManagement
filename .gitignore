@@ -1,0 +1,127 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Flask
+instance/
+.webassets-cache
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+hospital.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+.gitkeep
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# Exports
+exports/
+*.csv
+
+# Logs
+*.log
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Test coverage
+htmlcov/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+
+# IDE specific
+.project
+.pydevproject
+.settings/
+
+# HTML Reports
+*.html
+medical_report_*.html
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+.tmp/
+
+# Windows specific
+*.lnk
+$RECYCLE.BIN/
+
+# Redis
+redis.windows.conf
+redis.windows-service.conf
+redis-*.exe
+redis-*.pdb
+redis-benchmark.*
+
+# Image files
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+
+# Word/Office documents
+*.docx
+*.xlsx
+*.pptx
+*.doc
+
+# DLL and other binaries
+*.dll
+*.exe
+*.pdb
+*.so
+*.dylib
+
+# Dependencies lock files (optional - comment out if needed)
+# package-lock.json
+# yarn.lock
+# Pipfile.lock
